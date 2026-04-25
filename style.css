@@ -1,0 +1,200 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7;
+}
+
+.font-nunito {
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Style for the particle container */
+#particles-js {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    background-image: url('');
+    background-size: cover;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+.home {
+    position: relative;
+}
+
+.nav-active {
+    color: #011aff !important;
+    border-bottom: 0.2rem solid #011aff;
+    padding-bottom: 0.5rem;
+}
+
+.pulse {
+    animation: pound 0.35s infinite alternate;
+}
+
+@-webkit-keyframes pound {
+    to {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes pound {
+    to {
+        transform: scale(1.1);
+    }
+}
+
+/* -- New Skill Card Styles -- */
+.skill-card {
+    background-color: #2a1b4d;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    min-height: 12rem;
+    cursor: pointer;
+}
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(42, 27, 77, 0.5);
+}
+.skill-card-content {
+     transition: filter 0.3s ease-in-out;
+     flex-grow: 1;
+}
+.skill-card:hover .skill-card-content {
+    filter: blur(3px) brightness(0.6);
+}
+.view-details-btn {
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    opacity: 0;
+    transform: translateY(125%);
+    transition: all 0.3s ease-in-out;
+    background-color: rgba(31, 41, 55, 0.5); 
+    color: white;
+    font-weight: 700;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    width: calc(100% - 2rem);
+    text-align: center;
+}
+.skill-card:hover .view-details-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+.view-details-btn:hover {
+    background-color: rgba(31, 41, 55, 0.75); 
+}
+.skill-progress-bar {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 9999px;
+    height: 1rem;
+    position: relative;
+}
+.skill-progress {
+    background: linear-gradient(90deg, rgba(250,204,21,1) 0%, rgba(245,158,11,1) 100%);
+    height: 100%;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #2a1b4d;
+}
+
+/* STYLES FROM PROJECT.HTML */
+.card-glass {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.card-glass-darker {
+    background: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+}
+.detail-page-bg {
+    background-color: #E5E7EB; 
+}
+.detail-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+}
+.key-resp-card {
+     background: rgba(229, 231, 235, 0.7); 
+     box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+}
+.vertical-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+}
+
+/* FULL-PAGE PROJECT MODAL */
+#project-modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(17, 24, 39, 0.95); 
+    z-index: 100;
+    display: none; 
+    overflow-y: auto;
+}
+.project-modal-content {
+    background-color: white;
+    border-radius: 0.75rem; 
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); 
+    padding: 2rem; 
+    width: 100%;
+    max-width: 64rem; 
+    margin: 2.5rem auto; 
+    position: relative; 
+}
+.project-modal-close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    color: #6B7280; 
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.project-modal-close-btn:hover {
+    color: #DC2626; 
+}
+.project-modal-back-btn {
+    display: inline-flex; 
+    align-items: center;
+    gap: 0.5rem; 
+    background-color: #F59E0B; 
+    color: #1F2937; 
+    font-weight: 700; 
+    padding: 0.75rem 2rem; 
+    border-radius: 0.375rem; 
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); 
+    transition: background-color 0.3s ease;
+}
+.project-modal-back-btn:hover {
+    background-color: #D97706; 
+}
+
+/* NEW: Resource Library Animations and Cards */
+.resource-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+.filter-btn-active {
+    background-color: #2563EB !important; /* Blue 600 */
+    color: white !important;
+    border-color: #2563EB !important;
+}
